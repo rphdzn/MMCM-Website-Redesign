@@ -1,0 +1,200 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+/* Navigation Bar Styles*/
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  background-color: #fff;
+  border-top: 1px solid #e0e0e0;
+  font-family: Arial, sans-serif;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.nav-logo img {
+  height: 60px;
+  width: auto;
+}
+
+.main-nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  align-items: center;
+}
+
+.main-nav li {
+  font-family: "Raleway", sans-serif;
+  margin-right: 25px;
+}
+
+.main-nav a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  font-size: 16px;
+  transition: color 0.3s ease;
+}
+
+.main-nav a:hover {
+  color: #004d9c;
+}
+
+.nav-buttons {
+  font-family: "Raleway", sans-serif;
+  display: flex;
+  gap: 10px;
+}
+
+.btn {
+  padding: 10px 20px;
+  text-decoration: none;
+  color: #fff;
+  border-radius: 15px;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.btn-red {
+  background-color: #e60023;
+}
+
+.btn-blue {
+  background-color: #01014f;;
+}
+
+.btn-red:hover {
+  background-color: #c4001a;
+}
+
+.btn-blue:hover {
+  background-color: #000021;
+}
+
+/*Footer*/
+
+.footer{
+    display:flex;
+    flex: wrap;
+    justify-content: center;
+    background-color: #01014f;
+    font-family: "Raleway", sans-serif;
+    color:#ffffff;
+    padding: 10px 0px 10px 0px;
+}
+
+.address-container{
+    display: flex;
+    align-items: center;
+    margin: 0px 20px 0px 20px;
+}
+.address-img img{
+    max-height: 40px;
+    margin: 0px 20px 0px 0px;
+}
+
+.contact-container1{
+    display: flex;
+    align-items: center;
+    margin: 0px 20px 0px 20px;
+}
+.contact1-img img{
+    max-height: 40px;
+    margin: 0px 20px 0px 0px;
+}
+
+.contact-container2{
+    display: flex;
+    align-items: center;
+    margin: 0px 20px 0px 40px;
+}
+
+.contact2-img img{
+    max-height: 40px;
+    margin: 0px 20px 0px 0px;
+}
+
+/* Home Sections */
+
+.image{
+    display: flex;
+    justify-content: center;
+    margin: 15px 0px 15px 0px;
+}
+
+.introduction{
+  font-family: "Raleway", sans-serif;
+  color: #313131;
+  text-align: center;
+  line-height: 1.2rem;
+  font-size: 1.5rem;
+  margin-top: 5rem;
+}
+
+        .introduction p{
+        font-size: 1.1rem;
+        color: #5d5d5d;
+        margin: 0rem 10rem 0rem 10rem;
+        line-height: 1.5rem;
+        }
+
+
+
+.card-container{
+    display: flex;
+    justify-content: center;
+    gap: 3rem;
+    padding-top: 3rem;
+    padding-bottom: 3rem;
+}
+
+        .college-card{
+            flex: 2 2 50px;
+            max-width: 500px;
+            font-family: "Raleway", sans-serif;
+            background-color: #ffffff;
+            color: #01014f;
+            border-radius: 10rem;
+            text-align: center;
+            align-items: center;
+            box-shadow: 1px 1px 5px 3px #4646461a;
+            transition: width .7s ease-in-out .5s, background-color .3s linear, color .3s linear;
+
+        }
+
+        .shs-card{
+            flex: 2 2 50px;
+            max-width: 500px;
+            font-family: "Raleway", sans-serif;
+            background-color: #ffffff;
+            color: red;
+            border-radius: 10rem;
+            text-align: center;
+            align-items: center;
+            box-shadow: 1px 1px 5px 3px #4646461a;
+            transition: width .7s ease-in-out .5s, background-color .3s linear, color .3s linear;
+        }
+
+        .card-container h2{
+            margin: 50px 0px 50px 0px;
+        }
+
+        /*hover effects*/
+
+        .college-card:hover{
+            background-color: #01014f;
+            color: #ffffff;
+            transform: scale(110%);
+            box-shadow: 1px 1px 20px rgba(99, 99, 99, 0.4);
+        }
+
+        .shs-card:hover{
+            background-color: red;
+            color: #ffffff;
+            transform: scale(110%);
+            box-shadow: 1px 1px 20px rgba(99, 99, 99, 0.4);
+        }

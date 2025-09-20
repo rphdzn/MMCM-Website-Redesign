@@ -1,0 +1,243 @@
+@import url('https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+/* Navigation Bar Styles*/
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  background-color: #fff;
+  border-top: 1px solid #e0e0e0;
+  font-family: Arial, sans-serif;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.nav-logo img {
+  height: 60px;
+  width: auto;
+}
+
+.main-nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  align-items: center;
+}
+
+.main-nav li {
+  font-family: "Raleway", sans-serif;
+  margin-right: 25px;
+}
+
+.main-nav a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  font-size: 16px;
+  transition: color 0.3s ease;
+}
+
+.main-nav a:hover {
+  color: #004d9c;
+}
+
+.nav-buttons {
+  font-family: "Raleway", sans-serif;
+  display: flex;
+  gap: 10px;
+}
+
+.btn {
+  padding: 10px 20px;
+  text-decoration: none;
+  color: #fff;
+  border-radius: 15px;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.btn-red {
+  background-color: #e60023;
+}
+
+.btn-blue {
+  background-color: #01014f;
+}
+
+.btn-red:hover {
+  background-color: #c4001a;
+}
+
+.btn-blue:hover {
+  background-color: #000021;
+}
+
+/*Footer*/
+
+.footer{
+    display:flex;
+    flex: wrap;
+    justify-content: center;
+    background-color: #01014f;
+    font-family: "Raleway", sans-serif;
+    color:#ffffff;
+    padding: 10px 0px 10px 0px;
+}
+
+.address-container{
+    display: flex;
+    align-items: center;
+    margin: 0px 20px 0px 20px;
+}
+.address-img img{
+    max-height: 40px;
+    margin: 0px 20px 0px 0px;
+}
+
+.contact-container1{
+    display: flex;
+    align-items: center;
+    margin: 0px 20px 0px 20px;
+}
+.contact1-img img{
+    max-height: 40px;
+    margin: 0px 20px 0px 0px;
+}
+
+.contact-container2{
+    display: flex;
+    align-items: center;
+    margin: 0px 20px 0px 40px;
+}
+
+.contact2-img img{
+    max-height: 40px;
+    margin: 0px 20px 0px 0px;
+}
+
+/*About Body content*/
+
+.about-title{
+    font-family: "Raleway", sans-serif;
+    color: #313131;
+    text-align: center;
+    line-height: 1.2rem;
+    font-size: 1.5rem;
+    margin-top: 3rem;
+}
+
+    .about-title p{
+        font-size: 1.1rem;
+        color: #5d5d5d;
+        margin: 0rem 10rem 0rem 10rem;
+        line-height: 1.5rem;
+    }
+
+
+.video{
+    display: flex;
+    justify-content: center;
+    margin: 10px 0px 50px 0px;
+}
+
+/*Programs Body Content*/
+.program-table{
+    font-family: "Raleway", sans-serif;
+    color: #313131;
+    justify-content: center;
+    text-align: center;
+    line-height: 1.2rem;
+    font-size: 1.5rem;
+    margin-top: 3rem;
+    transition: width .7s ease-in-out .5s, background-color .5s linear;
+}
+
+    .program-title{
+      margin: 0px 0px 75px 0px;
+    }
+
+    /*.program-table li{
+      list-style-type: none;
+      line-height: 2rem;
+      text-align: center;
+      margin-left: -40px;
+    }*/
+
+    .program-table h2{
+      margin: 0px 0px 20px 0px;
+      padding: 20px 0px 20px 0px;
+    }
+
+    .program-table h3{
+      margin:0px 0px 5px 0px;
+      padding: 20px 0px 10px 0px;
+    }
+
+    .program-table p{
+        font-size: 1.1rem;
+        color: #5d5d5d;
+        margin: 0rem 10rem 0rem 10rem;
+        line-height: 1.5rem;
+    }
+
+    .program-table table{
+      display: flex;
+      text-align: center;
+      justify-content: center;
+      line-height: 1.5rem;
+      column-gap: 1rem;
+      padding: 20px 20px 20px 20px;
+      box-shadow: 1px 1px 5px 3px #4646461a;
+      border-radius: 3rem;
+    }
+
+    .arts-and-design{
+      display: flex;
+      justify-content: center;
+      margin: 0px auto 0px auto;
+      max-width: 20rem;
+    }
+
+    .tech-voc{
+      display: flex;
+      justify-content: center;
+      margin: 0px auto 0px auto;
+      max-width: 30rem;
+    }
+
+    .atycb td{
+      height: 2.5rem;
+    }
+
+    .cas{
+      max-width: 40rem;
+      margin: 0px auto 0px auto;
+    }
+
+    .cea td{
+      font-size: 1.4rem;
+      height: 2.5rem;
+      max-width: 10rem;
+    }
+
+    .chs td{
+      font-size: 1.4rem;
+      height: 2.5rem;
+      max-width: 10rem;
+    }
+
+    .program-table td{
+      max-width: 25rem;
+      padding: 0px 20px 0px 20px;
+
+    }
+
+    .SHS-academic-track td:hover{
+      color: red;
+    }
+
+    .college-programs td:hover{
+      color: #01014f;
+    }
